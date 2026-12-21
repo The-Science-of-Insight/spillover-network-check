@@ -1,0 +1,17 @@
+{
+ "repo": "network-spillover-audit",
+ "dist": "soi-network-spillover-audit",
+ "tool": "network_spillover_audit",
+ "version": "0.2.0",
+ "domain": "datascience",
+ "study_date": "2026-12-15",
+ "slug": "interference-graph-error",
+ "headline": "In simulation, missing ties shrank spillover estimates more than random extra ties",
+ "description": "In simulation, missing ties shrank spillover estimates more than random extra ties. From a Science of Insight case study.",
+ "topics": [
+  "data-science",
+  "causal-inference",
+  "science-of-insight"
+ ],
+ "case_url": "https://insight.agenticstandardmodel.ai/datascience/2026-12-15/case/"
+}

@@ -1,22 +1,24 @@
-# network-spillover-audit
+# spillover-network-check
 
-[![CI](https://github.com/The-Science-of-Insight/network-spillover-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/The-Science-of-Insight/network-spillover-audit/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/soi-network-spillover-audit.svg)](https://pypi.org/project/soi-network-spillover-audit/)
-[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/The-Science-of-Insight/network-spillover-audit/blob/main/LICENSE)
+[![CI](https://github.com/The-Science-of-Insight/spillover-network-check/actions/workflows/ci.yml/badge.svg)](https://github.com/The-Science-of-Insight/spillover-network-check/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/soi-spillover-network-check.svg)](https://pypi.org/project/soi-spillover-network-check/)
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/The-Science-of-Insight/spillover-network-check/blob/main/LICENSE)
 ![Status](https://img.shields.io/badge/status-prototype%2C%20simulation--tested-orange)
 
 **In simulation, missing ties shrank spillover estimates more than random extra ties.**
 
 network_spillover_audit is a Python tool: given outcomes, treatments and one or more candidate networks, it returns spillover estimates for each network and their union, a rescaled estimate, a tipping point, a randomization test and warnings. Use it to see how much an experiment's spillover estimate depends on the assumed network. Tested only in simulation.
 
+In its case study, and in the docstring below, this tool is called `network_spillover_audit`. Import it as `spillover_network_check`.
+
 A product of [The Science of Insight](https://github.com/The-Science-of-Insight). It came out of a published
-Data science methods case study (2026-12-15): [overview](https://insight.agenticstandardmodel.ai/datascience/2026-12-15/case/) · [paper](https://insight.agenticstandardmodel.ai/datascience/2026-12-15/paper/) ·
-[software](https://insight.agenticstandardmodel.ai/datascience/2026-12-15/software/) · [research log](https://insight.agenticstandardmodel.ai/datascience/2026-12-15/log/).
+Data science methods case study (2026-12-15): [overview](https://insight.agenticstandardmodel.ai/datascience/2026-12-15/case/) · [paper](https://insight.agenticstandardmodel.ai/datascience/2026-12-15/case/paper/) ·
+[software](https://insight.agenticstandardmodel.ai/datascience/2026-12-15/case/software/) · [knowledge graph](https://insight.agenticstandardmodel.ai/datascience/2026-12-15/case/graph/).
 
 ## Install
 
 ```bash
-pip install soi-network-spillover-audit
+pip install soi-spillover-network-check
 ```
 
 numpy is the only dependency (pandas optional). Python 3.10 or newer.
@@ -24,11 +26,11 @@ numpy is the only dependency (pandas optional). Python 3.10 or newer.
 ## Use
 
 ```python
-import network_spillover_audit
+import spillover_network_check
 ```
 
 ```bash
-network-spillover-audit --help          # or: python -m network_spillover_audit --help
+spillover-network-check --help          # or: python -m spillover_network_check --help
 ```
 
 | Function |
@@ -52,6 +54,10 @@ network-spillover-audit --help          # or: python -m network_spillover_audit 
 | `audit(Y, W, pi, graphs, rule="share", r=R_PC, recorded_share=None, tipping_on=None, tipping=True, test=True, measured_after_treatment=None, n_perturb=20, n_draws=500, seed=0, centre="none", conflict_check=True, n_shuffle=100, conflict_z=3.0)` |
 | `read_units(path)` |
 | `read_edges(path, ids)` |
+
+## Worked example
+
+[docs/examples/walkthrough.ipynb](examples/walkthrough.ipynb) applies the tool to data outside its case study, step by step, with outputs.
 
 ## When to trust it
 
@@ -81,7 +87,7 @@ python benchmarks/bench.py
 
 ## Documentation
 
-[https://the-science-of-insight.github.io/network-spillover-audit/](https://the-science-of-insight.github.io/network-spillover-audit/) (built from `docs/` with `mkdocs serve`).
+[https://the-science-of-insight.github.io/spillover-network-check/](https://the-science-of-insight.github.io/spillover-network-check/) (built from `docs/` with `mkdocs serve`).
 
 ## Releases
 

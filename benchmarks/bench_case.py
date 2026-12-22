@@ -1,7 +1,7 @@
 """Benchmark case for network_spillover_audit: make(n, rng) returns a zero-argument call to time."""
 import numpy as np
 
-import network_spillover_audit as tool
+import spillover_network_check as tool
 
 SIZES = {"small": 100, "large": 400}
 

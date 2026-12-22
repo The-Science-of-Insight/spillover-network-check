@@ -2,23 +2,23 @@
 import subprocess
 import sys
 
-import network_spillover_audit
+import spillover_network_check
 
 
 def test_imports_from_installed_package():
-    assert "site-packages" in network_spillover_audit.__file__ or "dist-packages" in network_spillover_audit.__file__ or "src" in network_spillover_audit.__file__
+    assert "site-packages" in spillover_network_check.__file__ or "dist-packages" in spillover_network_check.__file__ or "src" in spillover_network_check.__file__
 
 
 def test_docstring_says_when_to_trust_it():
-    doc = (network_spillover_audit.__doc__ or "").lower()
+    doc = (spillover_network_check.__doc__ or "").lower()
     assert len(doc) > 400 and ("trust" in doc or "when not" in doc)
 
 
 def test_version():
-    assert getattr(network_spillover_audit, "__version__", "0.2.0") == "0.2.0"
+    assert getattr(spillover_network_check, "__version__", "0.2.0") == "0.2.0"
 
 
 def test_command_line_help():
-    r = subprocess.run([sys.executable, "-m", "network_spillover_audit", "--help"], capture_output=True, text=True)
+    r = subprocess.run([sys.executable, "-m", "spillover_network_check", "--help"], capture_output=True, text=True)
     out = (r.stdout + r.stderr).lower()
     assert "usage" in out or "network_spillover_audit" in out

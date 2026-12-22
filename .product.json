@@ -1,6 +1,8 @@
 {
- "repo": "network-spillover-audit",
- "dist": "soi-network-spillover-audit",
+ "repo": "spillover-network-check",
+ "dist": "soi-spillover-network-check",
+ "module": "spillover_network_check",
+ "old_repo": "network-spillover-audit",
  "tool": "network_spillover_audit",
  "version": "0.2.0",
  "domain": "datascience",

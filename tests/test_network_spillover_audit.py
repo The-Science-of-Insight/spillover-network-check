@@ -12,7 +12,7 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 inv = load_study()  # noqa: E402
-import network_spillover_audit as nsa  # noqa: E402
+import spillover_network_check as nsa  # noqa: E402
 
 SHARED = ("weights", "top_eigvecs", "pc_estimate", "unbiased_estimate", "delete_ties", "add_ties", "n_ties",
           "perturb_delete_add", "tipping_point", "randomization_test", "wilson", "any_exposure", "hajek_any",

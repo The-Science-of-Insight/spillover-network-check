@@ -1,8 +1,8 @@
-site_name: network-spillover-audit
+site_name: spillover-network-check
 site_description: "In simulation, missing ties shrank spillover estimates more than random extra ties"
-site_url: https://the-science-of-insight.github.io/network-spillover-audit/
-repo_url: https://github.com/The-Science-of-Insight/network-spillover-audit
-repo_name: The-Science-of-Insight/network-spillover-audit
+site_url: https://the-science-of-insight.github.io/spillover-network-check/
+repo_url: https://github.com/The-Science-of-Insight/spillover-network-check
+repo_name: The-Science-of-Insight/spillover-network-check
 theme:
   name: material
   features: [content.code.copy]
